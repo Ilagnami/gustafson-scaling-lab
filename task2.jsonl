@@ -1,0 +1,8 @@
+{"task": "task2_membw", "p": 1, "run": 1, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0x762537a489a56b", "elapsed_sec": 26.081192999999985, "timestamp": 1796363630.3455508}
+{"task": "task2_membw", "p": 1, "run": 2, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0x762537ab53781b", "elapsed_sec": 45.99325790000057, "timestamp": 1796363676.3401837}
+{"task": "task2_membw", "p": 2, "run": 1, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0xdf5ec22", "elapsed_sec": 45.28457949999938, "timestamp": 1796363721.6253407}
+{"task": "task2_membw", "p": 2, "run": 2, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0x402822", "elapsed_sec": 44.63588499999969, "timestamp": 1796363766.2620523}
+{"task": "task2_membw", "p": 4, "run": 1, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0xc6a474c", "elapsed_sec": 43.54512059999979, "timestamp": 1796363809.826307}
+{"task": "task2_membw", "p": 4, "run": 2, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0x3e9cee44", "elapsed_sec": 44.98469959999966, "timestamp": 1796363854.953016}
+{"task": "task2_membw", "p": 8, "run": 1, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0xfcb40788", "elapsed_sec": 53.30305640000006, "timestamp": 1796363908.2569585}
+{"task": "task2_membw", "p": 8, "run": 2, "elements_per_proc": 30000000, "passes": 40, "stride": 17, "checksum": "0x30a7af38", "elapsed_sec": 51.61567269999978, "timestamp": 1796363959.8751428}
