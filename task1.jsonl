@@ -1,0 +1,12 @@
+{"task": "task1_mc", "p": 1, "run": 1, "samples_per_proc": 1007874862, "total_samples": 1007874862, "pi_estimate": 3.14160812555319, "elapsed_sec": 176.9804385, "timestamp": 1796358104.2006054}
+{"task": "task1_mc", "p": 1, "run": 2, "samples_per_proc": 1007874862, "total_samples": 1007874862, "pi_estimate": 3.1416260563506344, "elapsed_sec": 236.39232830000014, "timestamp": 1796358340.5959113}
+{"task": "task1_mc", "p": 1, "run": 3, "samples_per_proc": 1007874862, "total_samples": 1007874862, "pi_estimate": 3.141613094424018, "elapsed_sec": 334.36568510000006, "timestamp": 1796358674.9622045}
+{"task": "task1_mc", "p": 2, "run": 1, "samples_per_proc": 1007874862, "total_samples": 2015749724, "pi_estimate": 3.141623740586954, "elapsed_sec": 359.7143318000001, "timestamp": 1796359034.677066}
+{"task": "task1_mc", "p": 2, "run": 2, "samples_per_proc": 1007874862, "total_samples": 2015749724, "pi_estimate": 3.141564203433819, "elapsed_sec": 324.9685192999998, "timestamp": 1796359359.6617043}
+{"task": "task1_mc", "p": 2, "run": 3, "samples_per_proc": 1007874862, "total_samples": 2015749724, "pi_estimate": 3.1416100682546837, "elapsed_sec": 331.05449320000025, "timestamp": 1796359690.7169375}
+{"task": "task1_mc", "p": 4, "run": 1, "samples_per_proc": 1007874862, "total_samples": 4031499448, "pi_estimate": 3.141632072970583, "elapsed_sec": 341.0046029, "timestamp": 1796360031.7220302}
+{"task": "task1_mc", "p": 4, "run": 2, "samples_per_proc": 1007874862, "total_samples": 4031499448, "pi_estimate": 3.141605993344043, "elapsed_sec": 349.6107376, "timestamp": 1796360381.3337357}
+{"task": "task1_mc", "p": 4, "run": 3, "samples_per_proc": 1007874862, "total_samples": 4031499448, "pi_estimate": 3.141598774193854, "elapsed_sec": 334.97934529999975, "timestamp": 1796360716.313887}
+{"task": "task1_mc", "p": 8, "run": 1, "samples_per_proc": 1007874862, "total_samples": 8062998896, "pi_estimate": 3.1416142279972847, "elapsed_sec": 527.1184372999996, "timestamp": 1796361243.4331956}
+{"task": "task1_mc", "p": 8, "run": 2, "samples_per_proc": 1007874862, "total_samples": 8062998896, "pi_estimate": 3.141594243869533, "elapsed_sec": 438.49010139999973, "timestamp": 1796361681.9246364}
+{"task": "task1_mc", "p": 8, "run": 3, "samples_per_proc": 1007874862, "total_samples": 8062998896, "pi_estimate": 3.1415699784563134, "elapsed_sec": 442.1317836999997, "timestamp": 1796362124.0576394}
